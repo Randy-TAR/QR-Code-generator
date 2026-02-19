@@ -1,0 +1,23 @@
+{
+  "name": "link2qrcode",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "start": "node server.js",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "inquirer": "^13.2.5",
+    "path": "^0.12.7",
+    "qr-image": "^3.2.0",
+    "url": "^0.11.4"
+  },
+  "devDependencies": {}
+}
